@@ -1,0 +1,13 @@
+Number of Locations: 6
+Number of Roads: 7
+Road Connections:
+MG_Road Electronic_City 2
+MG_Road Koramangala 4
+Electronic_City Whitefield 2
+Whitefield Yelahanka 4
+Whitefield Jayanagar 6
+Jayanagar Yelahanka 2
+Koramangala Hebbal 3
+Hebbal Yelahanka 5
+Source: MG_Road
+Destination: Yelahanka
