@@ -1,0 +1,27 @@
+============================================================
+IDA* SEARCH RESULTS
+============================================================
+
+Optimal Path Found:
+MG_Road -> Electronic_City -> Whitefield -> Yelahanka
+
+Total Travel Cost: 8
+
+Number of Nodes Explored: 11
+
+Locations Visited During Search:
+1. MG_Road
+2. Electronic_City
+3. Whitefield
+4. Jayanagar
+5. Yelahanka
+6. Koramangala
+7. MG_Road
+8. Electronic_City
+9. Whitefield
+10. Jayanagar
+11. Yelahanka
+
+============================================================
+SEARCH COMPLETE
+============================================================
